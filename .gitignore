@@ -1,0 +1,5 @@
+build/
+generated/
+.vscode/
+*.uf2
+.DS_Store
